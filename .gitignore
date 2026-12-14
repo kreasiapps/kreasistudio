@@ -1,0 +1,6 @@
+# Konfigurasi Supabase lokal (berisi publishable key project kamu) — jangan ikut repo.
+# Salin supabase-config.example.js menjadi supabase-config.js lalu isi nilainya.
+supabase-config.js
+
+.DS_Store
+Thumbs.db
